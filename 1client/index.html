@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ProyectoDeGrado</title>
+
+  <style>
+        body{
+            background-image:url('./assets/claro.png') ;
+        }
+    </style>
+
+</head>
+
+<body>
+  <a href="principal.html">volver</a>
+<div class="contenedor_principal"> 
+   
+    <div class="izquierda">
+       
+       <input type="text" id="buscador" placeholder="cantidad nombre precio">
+        <div id="sugerencias"></div>
+            
+    
+        <br>
+        <button id="registrar">registrar</button>
+        <button id="limpiar" onclick="limpiar()">limpiar</button>
+
+    </div >
+   <div class="derecha" >
+     <table >
+      <thead>
+       <tr>
+       <th>Producto  </th>
+       <th>Cantidad  </th>
+       <th>precioU  </th>
+       <th>total  </th>
+       <th>Fecha  </th>
+      </tr>
+      </thead>
+      <tbody id="tabla-body">
+    </div>
+    <div>
+    
+           
+           
+    </div>
+  
+</div>          
+
+
+    <script src="tooltip.js">
+        
+    </script>
+   
+        
+    <script src="registrar.js">
+
+    </script>
+</body>
+</html>

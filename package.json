@@ -1,0 +1,45 @@
+{
+  "name": "tienda",
+  "version": "1.0.0",
+  "description": "Aplicación de escritorio para gestión de tienda con Electron y PostgreSQL",
+  "main": "2server/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electronmon 2server/main.js",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "electron": "^38.1.2",
+    "electron-builder": "^26.0.12",
+    "electron-reload": "^2.0.0-alpha.1",
+    "electronmon": "^2.0.3"
+  },
+  "build": {
+    "appId": "com.tienda.app",
+    "productName": "Tienda",
+    "directories": {
+      "buildResources": "assets",
+      "output": "dist"
+    },
+    "files": [
+      "2server/**/*",
+      "1client/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": "nsis",
+      "icon": "1client/assets/ico.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

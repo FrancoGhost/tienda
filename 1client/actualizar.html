@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>actualizarpass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="width: 100% ; height: 500px; 
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     ">
+        <img src="./assets/circulo-usuario-circulo-gradiente-azul_78370-4727.jpg" alt="" 
+         style="width: 200px; height: 200px;"
+        >
+        <p style="margin-bottom: 3px; ;">contraseña</p>
+        <input type="password" id="pas" style="text-align: center; " placeholder="admin">
+        <p style="margin-bottom: 3px;">nueva contraseña</p>
+        <input type="text" style="text-align:  center; "  id="nuevacontra">
+        <button style="margin-top: 7px;" onclick="revisarcontraactu()">actualizar</button>
+        <a href="login.html" style="text-decoration: none;">volver</a>
+
+
+    </div>
+
+    <script>
+         async function revisarcontraactu(){
+            let contra=document.getElementById('pas');
+            let contrase= String(contra.value).trim();
+            let nuevo= document.getElementById('nuevacontra');
+            let valor=String(nuevo.value).trim();
+            let matri = [valor];
+         
+           let respuesta = await window.db.consultar(
+            'select contra from contra'
+           );
+           let dbcontra=String(respuesta[0].contra).trim();
+        
+           if(dbcontra === contrase){
+            
+            await window.registrarconmarcadores.consultar('UPDATE contra SET contra = $1;', matri);
+              window.cambiarhtml.cambiar('../1client/login.html');
+
+           }
+          
+
+    
+
+        }
+
+
+ 
+ 
+       
+
+
+
+    </script>
+
+
+
+</body>
+</html>

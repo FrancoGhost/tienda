@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>proyectoDeGrado</title>
+    <style>
+        body{
+            background-image:url('./assets/claro.png') ;
+        }
+    </style>
+
+</head>
+<body>
+    <a href="index.html">volver</a>
+    <div style="display: flex; flex-direction: row;margin: 20px;">
+        <div>
+             <input type="text" id="buscador" placeholder="nombre">
+             <div id="sugerencias"></div>
+             <div style="margin-top: 12px;">
+             <button onclick="actualizarventa()">actualizar</button>
+             <button onclick="limpiar()">limpiar</button>      
+        </div>  
+        </div>
+        <div>
+            <input type="text" placeholder="cantidad" id="cantidad">
+            <input type="text" placeholder="precio unitario" id="preciounitario">
+        </div>
+      
+        
+       
+    </div>
+    <script src="actualizarventa.js"></script>
+</body>
+</html>

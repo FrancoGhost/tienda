@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div style=" width: 100%; height: 350px; display: flex;
+      flex-direction: column; align-items: center; justify-content: center; 
+      
+      "> 
+        <img src="./assets/circulo-usuario-circulo-gradiente-azul_78370-4727.jpg" alt=""
+        style="width: 240px; height:240px;"></img>
+        <p  style=" margin-bottom: 1px;">contraseña</p>
+        <input type="password" id="contra" style=" border-radius: 6px; text-align: center;"> 
+        <button style="margin-top: 6px;" onclick="revisarcontra()">ingresar</button>
+        
+        <a href="actualizar.html" style="text-decoration: none; margin-top:5px ;">actulizar contraseña </a>
+        
+        
+
+
+
+    
+    
+    </div>
+
+    <script>
+        async function revisarcontra(){
+            let contra=document.getElementById('contra');
+            let contrase= String(contra.value);
+         
+           let respuesta = await window.db.consultar(
+            'select contra from contra'
+           );
+          
+           let dbcontra=String(respuesta[0].contra);
+            
+           if(dbcontra == contrase){
+               await window.cambiarhtml.cambiar('../1client/principal.html');
+
+           }
+          
+          // contra.focus();
+           
+
+        }
+
+
+    </script>
+    
+    
+</body>
+</html>

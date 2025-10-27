@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>proyectoDeGrado</title>
+
+    <style>
+        body{
+            background-image:url('./assets/claro.png') ;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <a href="registrarproductos.html"> volver</a>
+    <div style=" width: 100%;display: flex; flex-direction: column;margin: 20px;">
+        <h1>actualizar fila</h1>
+        
+        <div>
+            <input type="text" placeholder="nombre" id="nombre1">
+            <input type="text" placeholder="precio compra" id="precio1">
+            <input type="text" placeholder="precio venta" id="precio_venta1">
+            <input type="number" placeholder="stock" id="stock1"> 
+            <label>
+            <input type="radio" name="medida1" value="1" checked>
+            unidad
+            </label>
+            <label>
+            <input type="radio" name="medida1" value="3">
+            kilo
+            </label>
+            <label>
+            <input type="radio" name="medida1" value="2">
+            litro
+            </label>
+            <label>
+            <input type="radio"name="medida1" value="4" >
+            metro
+            </label>
+
+        </div>
+        
+        <div style="margin-top: 12px;">
+            <button onclick="actualizarfila()">actualizar</button>
+            <button onclick="limpiar1()">limpiar</button>
+        </div>
+
+        <script src="registrarproductos.js"></script>
+    
+</body>
+</html>

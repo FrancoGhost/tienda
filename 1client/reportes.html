@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>proyectoDeGrado</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            background-image:url('./assets/claro.png') ;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="display: inline;">reportes actualizado el </h1>
+    <h1 id="fecha"b style="display: inline;"></h1>
+    <a href="principal.html">volver</a>
+    <div style="display: flex; flex-direction: row;">
+
+        <div style="height: 400px; overflow: scroll;">
+            productos y su cantidad
+              <table id="tablaexistencias" >
+                    <thead> 
+                        <tr>
+                            
+                            <th>nombre</th>
+                            <th>stock</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody id="body">
+
+                    </tbody>
+                </table>
+                <p>capital total :</p>
+                <div>
+                <p id="capital" style="display: inline;"></p>
+                <p style="display: inline;">bs</p>
+                </div>
+                <br>
+       </div>
+
+       <div style="height: 400px; overflow: scroll;">
+        ganancia por fecha
+        <br> 
+        <label for="fechainicio">fecha de inicio:</label>
+        <input type="date" id="fechainicio" name="fechainicio" required>
+        <label for="fechaifin">fecha fin:</label>
+        <input type="date" id="fechafin" name="fechafin" required>
+        <button id="btngenerarreporte" onclick="traerventas()">generar reporte</button>
+
+              <table id="tablaventas" >
+                    <thead> 
+                        <tr>
+                            
+                            <th>nombre</th>
+                            <th>cantidad</th>
+                            <th>fecha</th>
+                            <th>ganancia</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bodyventas">
+
+                    </tbody>
+                    
+                </table>
+                <p>total ganancia : </p> <p id="sumaganancia"></p>
+
+       </div>
+    </div>
+
+
+
+    <script src="reportes.js"></script>
+
+</body>
+</html>
